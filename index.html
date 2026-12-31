@@ -263,6 +263,21 @@ body.opened #swipe-hint{opacity:1}
 .wish-card-msg{font-size:17px;font-weight:600;color:var(--muted);font-style:italic;line-height:1.7}
 .wish-card-time{font-family:'Cinzel',serif;font-size:8px;letter-spacing:.22em;color:var(--muted);opacity:.5;margin-top:8px}
 
+/* CONTACT */
+.contact{background:var(--bg);padding:56px 24px 44px;text-align:center}
+.contact .section-eyebrow{color:var(--gold);margin-bottom:12px}
+.contact h3{font-family:'Italiana',serif;font-size:27px;color:var(--ink);margin-bottom:5px}
+.contact p{color:var(--muted);font-size:17px;font-weight:600;margin-bottom:28px;max-width:30ch;margin-left:auto;margin-right:auto;font-style:italic}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;max-width:420px;margin:0 auto}
+.contact-side{grid-column:span 2;font-family:'Cinzel',serif;letter-spacing:.22em;font-size:9px;color:var(--gold);text-align:center;margin-top:10px}
+.contact-side:first-child{margin-top:0}
+.contact-name{grid-column:span 2;font-family:'Italiana',serif;font-size:20px;color:var(--ink);margin-top:2px}
+.contact-num{grid-column:span 2;font-family:'Cormorant Garamond',serif;font-style:italic;font-size:17px;color:var(--muted);margin-bottom:4px}
+.cbtn{padding:12px;border-radius:4px;display:flex;align-items:center;justify-content:center;gap:7px;font-family:'Cinzel',serif;letter-spacing:.16em;font-size:9px;cursor:pointer;border:none;text-decoration:none}
+.cbtn-wa{background:#25D366;color:#f7f3fb}
+.cbtn-call{background:transparent;color:var(--gold);border:1px solid rgba(205,180,136,.35)}
+.cbtn svg{width:13px;height:13px}
+
 /* FOOTER */
 .footer{background:#3f3548;padding:34px 24px 30px;text-align:center;color:#f7f3fb;border-top:1px solid rgba(205,180,136,.12)}
 .footer .couple-initials{font-family:'Cinzel',serif;letter-spacing:.55em;font-size:11.5px;color:#cdb488;margin-bottom:16px}
@@ -275,7 +290,7 @@ body.opened #swipe-hint{opacity:1}
 .toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
 
 @media(min-width:640px){
-  .invite,.families,.details,.rsvp,.wishes{padding-left:44px;padding-right:44px}
+  .invite,.families,.details,.rsvp,.wishes,.contact{padding-left:44px;padding-right:44px}
 }
 </style>
 </head>
@@ -552,6 +567,40 @@ body.opened #swipe-hint{opacity:1}
         <button class="wfl-submit" type="button" onclick="submitWish()">SEND WISH ✦</button>
       </div>
       <div id="wgrid"></div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact">
+    <div class="reveal">
+      <div class="section-eyebrow">— GET IN TOUCH —</div>
+      <h3>Any questions?</h3>
+      <p>We'd love to hear from you — reach out to us anytime.</p>
+      <div class="contact-grid">
+        <div class="contact-side">— GROOM'S SIDE —</div>
+        <div class="contact-name">Mr. Dasan</div>
+        <div class="contact-num">+91 91888 43170</div>
+        <a class="cbtn cbtn-wa" href="https://wa.me/919188843170" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.52 3.48A12 12 0 003.48 20.52L2 22l1.55-1.45A12 12 0 1020.52 3.48z"/></svg>
+          <span>WHATSAPP</span>
+        </a>
+        <a class="cbtn cbtn-call" href="tel:+919188843170">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+          <span>CALL</span>
+        </a>
+
+        <div class="contact-side" style="margin-top:18px">— BRIDE'S SIDE —</div>
+        <div class="contact-name">Mr. Valsan</div>
+        <div class="contact-num">+91 81138 89943</div>
+        <a class="cbtn cbtn-wa" href="https://wa.me/918113889943" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.52 3.48A12 12 0 003.48 20.52L2 22l1.55-1.45A12 12 0 1020.52 3.48z"/></svg>
+          <span>WHATSAPP</span>
+        </a>
+        <a class="cbtn cbtn-call" href="tel:+918113889943">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+          <span>CALL</span>
+        </a>
+      </div>
     </div>
   </section>
 
